@@ -1,4 +1,4 @@
-If you already have a Drupal codebase on your host machine (e.g. in `~/Sites/my-drupal-site`), and don't want or need to deploy Drupal using a Drush make file, make the following changes to `config.yml` to build the Drupal VM for your site:
+If you already have a Drupal codebase on your host machine (e.g. in `~/Sites/my-drupal-site`), and don't want or need to build your Drupal site with a Drush make file, make the following changes to `config.yml` before building Drupal VM:
 
 ## Sync your Drupal codebase to the VM
 
