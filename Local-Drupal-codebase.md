@@ -33,3 +33,7 @@ apache_vhosts:
 ## Update MySQL info
 
 If you have your Drupal site configured to use a special database and/or user/password for local development (e.g. through a `settings.local.php` file), you can update the values for `mysql_databases` and `mysql_users` as well.
+
+## Build the VM, import your database
+
+Run `vagrant up` to build the VM with your codebase synced into the proper location. Once the VM is created, you can connect to the MySQL database (see the sidebar topic "MySQL - Connect to the DB") and import your site's database to the Drupal VM.
