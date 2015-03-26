@@ -6,6 +6,7 @@
 * [[Drupal multisite]]
 
 **Extra Software and Setup**
+* [[Syncing Folders]]
 * [[Connect to the MySQL Database]]
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
