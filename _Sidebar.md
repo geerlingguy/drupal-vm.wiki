@@ -6,7 +6,7 @@
 * [[Drupal multisite]]
 
 **Extra Software and Setup**
-* [[MySQL - Connecting to the DB]]
-* [[XHProf - Profiling Code]]
-* [[XDebug - Debugging Code]]
-* [[MailHog - Catching Emails]]
+* [[Connecting to the MySQL Database]]
+* [[Profile Code with XHProf]]
+* [[Debug Code with XDebug]]
+* [[Catch Emails with MailHog]]
