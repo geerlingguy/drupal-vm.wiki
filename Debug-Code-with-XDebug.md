@@ -2,10 +2,10 @@ XDebug can be a useful tool for debugging PHP applications, but it uses extra me
 
 If you don't need to use XDebug, you can remove it from the list of `installed_extras` entirely, before you `vagrant up` Drupal VM.
 
-## Configuring PHPStorm for XDebug with Drupal VM
+## PHPStorm and XDebug with Drupal VM
 
 TODO.
 
-## Configuring Sublime Text for XDebug with Drupal VM
+## Sublime Text and XDebug with Drupal VM
 
 TODO.
