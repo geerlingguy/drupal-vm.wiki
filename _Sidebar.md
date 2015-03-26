@@ -10,3 +10,6 @@
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
 * [[Catch Emails with MailHog]]
+
+**Other Information**
+* [[Drupal 6 Notes]]
