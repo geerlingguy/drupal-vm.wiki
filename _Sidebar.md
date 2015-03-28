@@ -16,4 +16,4 @@
 
 **Other Information**
 * [[Drupal 6 Notes]]
-* [[Extending Drupal VM with `newd`]]
+* [[Cloning Drupal VM with `newd`]]
