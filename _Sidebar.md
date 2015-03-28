@@ -9,6 +9,7 @@
 * [[Syncing Folders]]
 * [[Connect to the MySQL Database]]
 * [[Use Apache Solr for Search]]
+* [[Use Drush with Drupal VM]]
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
 * [[Catch Emails with MailHog]]
