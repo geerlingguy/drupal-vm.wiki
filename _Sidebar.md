@@ -8,6 +8,7 @@
 **Extra Software and Setup**
 * [[Syncing Folders]]
 * [[Connect to the MySQL Database]]
+* [[Use Apache Solr for Search]]
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
 * [[Catch Emails with MailHog]]
