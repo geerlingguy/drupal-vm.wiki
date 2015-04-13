@@ -6,6 +6,8 @@ If you have `phpmyadmin` listed as one of the `installed_extras` inside `config.
 
 More about how to use phpMyAdmin: [phpMyAdmin documentation](http://docs.phpmyadmin.net/).
 
+_Note_: If you get the error `#1146 - Table 'phpmyadmin.pma_table_uiprefs' doesn't exist` when browsing tables in phpMyAdmin, please log into the VM using `vagrant ssh`, then run the command `sudo dpkg-reconfigure phpmyadmin`, and follow the onscreen prompts. This error is caused by [a bug in phpMyAdmin's Ubuntu package installation](http://stackoverflow.com/a/24937839/100134).
+
 ## Connect using Sequel Pro (or a similar client):
 
   1. Use the SSH connection type.
