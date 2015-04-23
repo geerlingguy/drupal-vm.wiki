@@ -30,6 +30,21 @@ Generally speaking:
 
 There are a number of issues people encounter with synced folders from time to time. The most frequent issues are listed below with possible solutions:
 
+### Using Native Synced Folders
+
+You can use a native synced folder, which should work pretty flawlessly on any platform, but with a potential serious performance downside (compared to other synced folder methods). Just set `type` to `""`, and you can even put the synced folder inside the drupal-vm folder using a relative path, like:
+
+```yaml
+vagrant_synced_folders:
+  - local_path: docroot
+    destination: /var/www/docroot
+    id: drupal
+    type: ""
+    create: true
+```
+
+See [this issue](https://github.com/geerlingguy/drupal-vm/issues/67) for more information.
+
 ### VirtualBox Guest Additions out of date
 
 If you get errors when running `vagrant up` stating that your guest additions are out of date, you can fix this easily by installing the `vagrant-vbguest` plugin. Run the following command in the drupal-vm folder: `vagrant plugin install vagrant-vbguest`.
