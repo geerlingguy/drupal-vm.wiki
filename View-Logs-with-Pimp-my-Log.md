@@ -12,3 +12,5 @@ Some log files you may be interested in monitoring:
   - `/var/log/mysql.err` (MySQL error log)
   - `/var/log/mysql-slow.log (MySQL slow query log)
   - `/var/log/syslog` (enable the Drupal syslog module to route watchdog log entries to this file)
+
+For MySQL logs, you might want to read through the PML docs on [MySQL](http://support.pimpmylog.com/kb/softwares/mysql).
