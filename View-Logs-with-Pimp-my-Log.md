@@ -7,7 +7,8 @@ When configuring Pimp my Log (on the first visit to the `local.pimpmylog.com` UR
 Some log files you may be interested in monitoring:
 
   - `/var/log/apache2/access.log`
-  - `/var/log/apache2/error.log`
+  - `/var/log/apache2/error.log` (this log will show Apache and PHP notices/warnings/errors)
   - `/var/log/apache2/other_vhosts_access.log`
-  - `/var/log/mysql/error.log`
+  - `/var/log/mysql.err` (MySQL error log)
+  - `/var/log/mysql-slow.log (MySQL slow query log)
   - `/var/log/syslog` (enable the Drupal syslog module to route watchdog log entries to this file)
