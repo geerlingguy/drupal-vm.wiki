@@ -10,4 +10,4 @@ Some log files you may be interested in monitoring:
   - `/var/log/apache2/error.log`
   - `/var/log/apache2/other_vhosts_access.log`
   - `/var/log/mysql/error.log`
-  - `/var/log/syslog`
+  - `/var/log/syslog` (enable the Drupal syslog module to route watchdog log entries to this file)
