@@ -1,25 +1,12 @@
-If you have Drush installed on your host workstation, and would like to interact with a Drupal site running inside Drupal VM, you can add a Drush alias to do so.
+If you have Drush installed on your host workstation, and would like to interact with a Drupal site running inside Drupal VM, there are drush aliases automatically created by Drupal VM for each of the virtual hosts you have configured.
 
-Normally, you can add drush alias files in `~/.drush` for all the sites you work on, so it's easier to manage all your sites with Drush. Create the file `~/.drush/drupalvm.aliases.drushrc.php`, with the following contents:
+With the example configuration, you can manage the example Drupal site using the Drush alias `@drupaltest.dev`. For example, to check if Drush can connect to the site in Drupal VM, run:
 
-```php
-<?php
-
-/**
- * Drupal VM drush aliases.
- *
- * @see example.aliases.drushrc.php.
- */
-
-$aliases['drupaltest.dev'] = array(
-  'uri' => 'drupaltest.dev',
-  'root' => '/var/www/drupal',
-  'remote-host' => 'drupaltest.dev',
-  'remote-user' => 'vagrant',
-  'ssh-options' => '-o PasswordAuthentication=no -i ~/.vagrant.d/insecure_private_key',
-);
+```
+$ drush @drupaltest.dev status
+TODO
 ```
 
-Now, you should be able to use drush to manage your Drupal VM site (in this case, the default `drupaltest.dev` site; adjust the alias configuration according to your own site configuration), with commands like:
+Drupal VM automatically generates a drush alias file in `~/.drush/drupalvm.aliases.drushrc.php` with an alias for every site you have defined in the `apache_vhosts` variable.
 
-    $ drush @drupaltest.dev status
+You can disable Drupal VM's automatic Drush alias file management if you want to manage drush aliases on your own. Just set the `configure_local_drush_aliases` variable in `config.yml` to `false`.
