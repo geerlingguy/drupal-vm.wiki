@@ -18,4 +18,5 @@
 
 **Other Information**
 * [[Drupal 6 Notes]]
+* [[Windows Notes]]
 * [[Cloning Drupal VM with newd]]
