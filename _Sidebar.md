@@ -17,6 +17,7 @@
 * [[Catch Emails with MailHog]]
 
 **Other Information**
+* [[Switching the base OS]]
 * [[Drupal 6 Notes]]
 * [[Windows Notes]]
 * [[Cloning Drupal VM with newd]]
