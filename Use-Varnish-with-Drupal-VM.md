@@ -12,3 +12,21 @@ apache_listen_port: "81"
 varnish_listen_port: "80"
 varnish_default_backend_port: "81"
 ```
+
+## Required Drupal Changes
+
+In order for Varnish to actually do anything helpful (instead of just pass through requests and responses to/from the Apache backend), you need to set a few settings in Drupal:
+
+
+  - On the `/admin/config/development/performance` page:
+    - Check the 'Cache pages for anonymous users' setting (if it's not already enabled).
+    - Set both the 'Minimum Cache Lifetime' and 'Expiration of cached pages' values to something reasonable (e.g. 5, 10, or 15 minutes—or much more if you don't update the content on the site much!).
+
+You will also need to make a few small changes to your site's `settings.php` configuration to make Drupal work correctly behind a reverse proxy like Varnish:
+
+```php
+$conf['reverse_proxy'] = TRUE;
+$conf['reverse_proxy_addresses'] = array('127.0.0.1');
+```
+
+If you don't set these values, Drupal will think all requests are coming from `127.0.0.1`. There are other settings you can change to make Drupal not store copies of cached pages in the Database (since Varnish is caching everything, this is redundant), but those other settings are not covered here.
