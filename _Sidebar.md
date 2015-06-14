@@ -11,6 +11,7 @@
 * [[Use Apache Solr for Search]]
 * [[Use Drush with Drupal VM]]
 * [[Use Drupal Console with Drupal VM]]
+* [[Use Varnish with Drupal VM]]
 * [[View Logs with Pimp my Log]]
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
