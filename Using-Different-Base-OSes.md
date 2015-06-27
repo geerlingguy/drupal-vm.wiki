@@ -11,7 +11,21 @@ For certain OSes, there are a couple other caveats and tweaks you may need to pe
 
 ## RedHat Enterprise Linux / CentOS 7
 
-TODO.
+RHEL/CentOS 7 switched from using MySQL as the default database system to using MariaDB, so to make sure everything is configured properly, you need to add the following to `config.yml` so MariaDB installs correctly:
+
+```yaml
+mysql_packages:
+  - mariadb
+  - mariadb-server
+  - mariadb-libs
+  - MySQL-python
+  - perl-DBD-MySQL
+mysql_daemon: mariadb
+mysql_socket: /var/lib/mysql/mysql.sock
+mysql_log_error: /var/log/mariadb/mariadb.log
+mysql_syslog_tag: mariadb
+mysql_pid_file: /var/run/mariadb/mariadb.pid
+```
 
 ## RedHat Enterprise Linux / CentOS 6
 
