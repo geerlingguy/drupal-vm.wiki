@@ -10,8 +10,10 @@ TODO.
 
 After configuring Drupal VM to [use a different base OS](https://github.com/geerlingguy/drupal-vm/wiki/Using-Different-Base-OSes) (in this case, CentOS 7), you need to do the following to get PHP 7 running inside the VM:
 
-  1. Add the following to `config.yml`:
+  1. Make the following changes to `config.yml`:
     ```yaml
+    install_site: false
+    
     php_executable: php70
     php_packages:
       - ImageMagick
