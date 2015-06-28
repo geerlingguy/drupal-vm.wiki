@@ -23,3 +23,4 @@
 * [[Drupal 6 Notes]]
 * [[Windows Notes]]
 * [[Cloning Drupal VM with newd]]
+* [[PHP7 on Drupal VM]]
