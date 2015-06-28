@@ -12,8 +12,10 @@ After configuring Drupal VM to [use a different base OS](https://github.com/geer
 
   1. Make the following changes to `config.yml`:
     ```yaml
+    # Drush site-install is currently broken when run with PHP 7.
     install_site: false
     
+    # Changes to make PHP 7 work in CentOS via Remi's repo.
     php_executable: php70
     php_packages:
       - ImageMagick
@@ -41,5 +43,7 @@ After configuring Drupal VM to [use a different base OS](https://github.com/geer
     ```
 
   4. Log back out (type `exit` to exit the session in the VM) and run `vagrant provision`. This should pick back up where the provisioning left off earlier, and complete installation.
+
+  5. Since automatic site install via Drush is disabled (in step 1), if you want to install Drupal, you can do so manually after provisioning is complete, by visiting `http://drupalvm.dev/` in your browser and following the normal Drupal install process.
 
 Note: Make sure you're running the latest version of all Ansible role dependencies by running `ansible-galaxy install -r provisioning/requirements.txt --force` inside the root Drupal VM project folder.
