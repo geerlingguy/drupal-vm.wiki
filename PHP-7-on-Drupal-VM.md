@@ -4,7 +4,7 @@ Note that, at this time (summer 2015), PHP 7 is still in pre-beta releases, and 
 
 ## Ubuntu 14.04
 
-TODO.
+TODO - Currently the only way to get PHP 7 (any version) running on Ubuntu is to build from source. This is supported by Drupal VM and is not too difficult, but it requires a few manual steps to make sure Apache and PHP play nice together, so this process is not currently documented here.
 
 ## RedHat/CentOS 7
 
