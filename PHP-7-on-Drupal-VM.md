@@ -4,7 +4,7 @@ Note that, at this time (summer 2015), PHP 7 is still in pre-beta releases, and 
 
 ## Ubuntu 14.04
 
-TODO - Currently the only way to get PHP 7 (any version) running on Ubuntu is to build from source. This is supported by Drupal VM and is not too difficult, but it requires a few manual steps to make sure Apache and PHP play nice together, so this process is not currently documented here.
+TODO - Currently the simplest way to get PHP 7 (any version) running on Ubuntu is to build from source. This is supported by Drupal VM and is not too difficult, but it requires a few manual steps to make sure Apache and PHP play nice together, so this process is not currently documented here.
 
 ## RedHat/CentOS 7
 
@@ -48,3 +48,7 @@ After configuring Drupal VM to [use a different base OS](https://github.com/geer
   5. Since automatic site install is disabled (in step 1), if you want to install Drupal, you can do so manually after provisioning is complete, by visiting `http://drupalvm.dev/` in your browser and following the normal Drupal install process.
 
 Note: Make sure you're running the latest version of all Ansible role dependencies by running `ansible-galaxy install -r provisioning/requirements.txt --force` inside the root Drupal VM project folder.
+
+## Zend nightly PHP 7 builds
+
+Zend has a repository with [nightly PHP 7 builds](http://php7.zend.com/repo.php) for either RHEL/CentOS 7 or Debian 8/Ubuntu 14.04, but the repository requires some manual configuration and setup and is not going to be officially supported as a PHP 7 installation method within Drupal VM.
