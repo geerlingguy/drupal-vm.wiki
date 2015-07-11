@@ -1,0 +1,1 @@
+TODO - Add documentation for enabling the `installed_extras` `selenium` item, and using Behat to do BDD on Drupal sites on Drupal VM.
