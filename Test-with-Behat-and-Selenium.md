@@ -26,4 +26,6 @@ $ behat --version
 behat version 3.0.15
 ```
 
+_You can also include the `behat/*` and `drupal/drupal-extension` directly in your project's `composer.json` file, and install the dependencies per-project. Either option (installing globally, like above, or installing per-project) is perfectly acceptable._
+
 TODO.
