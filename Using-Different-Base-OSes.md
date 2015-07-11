@@ -29,8 +29,6 @@ mysql_pid_file: /var/run/mariadb/mariadb.pid
 
 **XHProf**: XHProf is installed in a different directory for RedHat/CentOS (as opposed to Debian/Ubuntu), you will need to update the `"xhprof.drupalvm.dev"` vhost to point to the `documentroot` `"/usr/share/pear/xhprof_html"`.
 
-**Composer**: Add `composer_path: /usr/bin/composer` inside `config.yml` so Composer will be available to all users, including the root user.
-
 ## RedHat Enterprise Linux / CentOS 6
 
 **PHP OpCache**: PHP's OpCache (if you're using PHP > 5.5) requires the following setting to be configured in `config.yml` (see upstream bug: [CentOS (6) needs additional php-opcache package](https://github.com/geerlingguy/ansible-role-php/issues/39)):
@@ -40,5 +38,3 @@ php_opcache_enabled_in_ini: false
 ```
 
 **XHProf**: XHProf is installed in a different directory for RedHat/CentOS (as opposed to Debian/Ubuntu), you will need to update the `"xhprof.drupalvm.dev"` vhost to point to the `documentroot` `"/usr/share/pear/xhprof_html"`.
-
-**Composer**: Add `composer_path: /usr/bin/composer` inside `config.yml` so Composer will be available to all users, including the root user.
