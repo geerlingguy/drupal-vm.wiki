@@ -17,6 +17,7 @@
 * [[Profile Code with XHProf]]
 * [[Debug Code with XDebug]]
 * [[Catch Emails with MailHog]]
+* [[Test with Behat and Selenium]]
 
 **Other Information**
 * [[Using Different Base OSes]]
