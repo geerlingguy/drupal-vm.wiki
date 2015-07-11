@@ -80,13 +80,13 @@ Feature: Test DrupalContext
   As a developer
   I need to run a simple interface test
 
-  Scenario: Viewing content in a region                                             # features/drupal/Messages.feature:6
+  Scenario: Viewing content in a region                                             # features/drupal/HomeContent.feature:6
     Given I am on the homepage                                                      # Drupal\DrupalExtension\Context\MinkContext::iAmOnHomepage()
     Then I should see "No front page content has been created yet" in the "content" # Drupal\DrupalExtension\Context\MinkContext::assertRegionText()
 
 1 scenario (1 passed)
 2 steps (2 passed)
-0m5.17s (26.49Mb)
+0m0.56s (26.48Mb)
 ```
 
 Hooray! Now you're ready to get started testing ALL THE THINGS! Check out the following resources for more information about Behat and Drupal:
