@@ -4,7 +4,38 @@ Note that, at this time (summer 2015), PHP 7 is still in pre-beta releases, and 
 
 ## Ubuntu 14.04
 
-TODO - Currently the simplest way to get PHP 7 (any version) running on Ubuntu is to build from source. This is supported by Drupal VM and is not too difficult, but it requires a few manual steps to make sure Apache and PHP play nice together, so this process is not currently documented here.
+Currently the most reliable way to get PHP 7 (any version) running on Ubuntu is to build from source. This is supported by Drupal VM and is not too difficult, but it requires a few manual steps to make sure Apache and PHP play nice together, so this process is not currently documented here.
+
+Otherwise, Ondřej Surý also has a PPA for PHP 7.0 that is included with Drupal VM, and you can make the following additions/changes to your `config.yml` to use it:
+
+```yaml
+php_version: "7.0"
+php_packages:
+  - libapache2-mod-php7.0
+  - php7.0-mcrypt
+  - php7.0-common
+  - php7.0-cli
+  - php7.0-curl
+  - php7.0-dev
+  - php7.0-fpm
+  - php7.0-gd
+  - libpcre3-dev
+php_mysql_package: php7.0-mysqlnd
+```
+
+However, there's currently a bug with the beta1 version of the package, causing the following error during `vagrant up`:
+
+```
+Creating config file /etc/php/7.0/mods-available/pdo.ini with new version
+cp: cannot create regular file ‘/etc/php/7.0/mods-available/pdo.ini’: No such file or directory
+dpkg: error processing package php7.0-common (--configure):
+ subprocess installed post-installation script returned error exit status 1
+dpkg: dependency problems prevent configuration of php7.0-cli:
+ php7.0-cli depends on php7.0-common (= 7.0.0~beta1-1+deb.sury.org~trusty+useatyourownrisk5); however:
+  Package php7.0-common is not configured yet.
+```
+
+This page will be updated with more information once this packaging bug is fixed or a workaround is found.
 
 ## RedHat/CentOS 7
 
