@@ -23,19 +23,7 @@ php_packages:
 php_mysql_package: php7.0-mysqlnd
 ```
 
-However, there's currently a bug with the beta1 version of the package, causing the following error during `vagrant up`:
-
-```
-Creating config file /etc/php/7.0/mods-available/pdo.ini with new version
-cp: cannot create regular file ‘/etc/php/7.0/mods-available/pdo.ini’: No such file or directory
-dpkg: error processing package php7.0-common (--configure):
- subprocess installed post-installation script returned error exit status 1
-dpkg: dependency problems prevent configuration of php7.0-cli:
- php7.0-cli depends on php7.0-common (= 7.0.0~beta1-1+deb.sury.org~trusty+useatyourownrisk5); however:
-  Package php7.0-common is not configured yet.
-```
-
-This page will be updated with more information once this packaging bug is fixed or a workaround is found.
+However, there's currently a bug with the beta1 version of the package, which causes installation to fail (see: https://github.com/oerdnj/deb.sury.org/issues/87). This section will be updated with more information once this packaging bug is fixed or a workaround is found.
 
 ## RedHat/CentOS 7
 
