@@ -1,1 +1,1 @@
-Welcome to the Drupal VM Wiki! Please visit one of the pages in the sidebar.
+Drupal VM documentation has been moved. Please visit http://docs.drupalvm.com/
