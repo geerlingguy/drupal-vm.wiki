@@ -1,1 +1,1 @@
-This page has been moved: http://docs.drupalvm.com/en/latest/deployment/drush-make/
+This page has moved: http://docs.drupalvm.com/en/latest/deployment/drush-make/
