@@ -1,1 +1,1 @@
-This page has moved: http://docs.drupalvm.com/en/latest/extras/xhprof/
+This page has moved: http://docs.drupalvm.com/en/latest/extras/xdebug/
